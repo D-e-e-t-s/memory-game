@@ -42,4 +42,5 @@ How it actually looks: <img width="263" height="362" alt="Screenshot 2026-10-31 
 
 What I want to design on: <img width="263" height="362" alt="Screenshot 2026-10-31 dd155901" src="https://github.com/user-attachments/assets/6bb02e85-9d75-4db7-adec-dc77dc464c30" />
 
-
+Heres the link: [https://cad.onshape.com/documents/d8e49caea4ebb547be22d806/w/bb5fbf768cc37dac87850efb/e/06bc93395135514857ad967f?renderMode=0&uiState=6b1592c89fa94d9c0b9eb9fd](url)
+Also I want to print this out myself once i get the 3D printer so I won't be printing it during my build weeks I wanted to remove the journal entry but I can't but I still finished all of the work for it!
