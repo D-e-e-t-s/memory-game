@@ -1,5 +1,8 @@
 # memory-appa-game
 So my plan originally was to make a reaction time game but later when I started doing my firmware I thought that doing a memory game would be more fun. So my plan was to create an appa pcb layout for my game since I wanted to incorporate some of the stuff that I like into my projects. 
+# What it is
+This project is a memory game. Basically lights will flash on the LED and you have to match the pattern with the buttons. It goes all the way up to level 50. The design for this is appa from avatar the last airbender.
+# Steps
 Step 1: I started working on creating the PCB I only wanted 3 buttons and 3 leds so I did just that and wired my resistors too (to the leds) . I also added the microcontroller as seen below. 
 <img width="461" height="483" alt="Screenshot 2026-10-30 185535" src="https://github.com/user-attachments/assets/caf9b2e0-bd5f-46a4-bc6f-dbec52ca6619" />
 Actually originally I didn't think of the appa idea and wanted to create something simple as seen below but then I changed it because as said before, I wanted something that represented what I liked. (the picture below was my original design)
